@@ -1,0 +1,11 @@
+.venv-holoscan/
+.venv-isaacsim/
+logs/
+__pycache__/
+*.pyc
+data/
+train/
+videos/
+*.mp4
+keys
+!docs/media/*.mp4
